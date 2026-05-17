@@ -1,0 +1,67 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Excel files (excluded as requested)
+*.xlsx
+*.xls
+
+# Executable files (excluded as requested)
+*.exe
+
+# Build artifacts
+/dist/
+/bin/
+/build/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# Profiling data
+*.prof
+*.cpu
+*.mem
+
+# Backup files
+*.bak
+*.tmp
+
+# Specific to Go modules
+go.sum
+
+# Coverage reports
+coverage.html
+coverage.out
